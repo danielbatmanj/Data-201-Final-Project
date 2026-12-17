@@ -8,6 +8,24 @@ For this project, I selected the Banknote Authentication dataset from the UCI Ma
 
 **Main finding**: Both logistic regression and the final neural network successfully classified all banknotes in the testing dataset, achieving 100% testing accuracy and recall. Although tuning improved the neural network's training accuracy, it did not outperform logistic regression on the testing data. This demonstrates that a more complex model does not necessarily produce better results.
 
-| Metric | Logistic Regression | Neural Network |
-| Training accuracy | 99.50% | 100% |
-| Testing accuracy | 100%
+## Results
+
+| Metric | Logistic Regression | Final Neural Network |
+|---|---:|---:|
+| Training Accuracy | 99.50% | 100% |
+| Testing Accuracy | 100% | 100% |
+| Testing Recall | 100% | 100% |
+| Correct Test Predictions | 270/270 | 270/270 |
+| Incorrect Test Predictions | 0 | 0 |
+| Accuracy Improvement | Baseline | 0 percentage points |
+
+## Final Neural Network Configuration
+
+| Parameter | Value |
+|---|---:|
+| Hidden Neurons | 5 |
+| Learning Rate | 0.01 |
+| Validation Accuracy | 100% |
+| Weights | 25 |
+| Biases | 6 |
+| Total Trainable Parameters | 31 |
